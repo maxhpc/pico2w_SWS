@@ -1,0 +1,6 @@
+{"wifi_ssid": "<ssid>"
+,"wifi_pass": "<password>"
+,"udp_host":  "dev.maxhpc.ai"
+,"udp_port":  22222
+,"sleep_sec": 30
+}

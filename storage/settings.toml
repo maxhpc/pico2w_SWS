@@ -1,0 +1,4 @@
+wifi_ssid = "<ssid>"
+wifi_pass = "<password>"
+tcp_host  = "pico2w.maxhpc.ai"
+tcp_port  = 22222
